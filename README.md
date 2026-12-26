@@ -198,6 +198,8 @@ A short press on the button starts a game when stopped and stops it while playin
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-air-hockey-robot-goalie/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=air-hockey-robot-goalie)
 - [Bill of Material (PDF)](docs/Air%20Hockey%20Robot%20Goalie%20-%20Desktop%20Table%20with%20Self-Aiming%20Defender%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/Air%20Hockey%20Robot%20Goalie%20-%20Desktop%20Table%20with%20Self-Aiming%20Defender%20-%20Build%20Guide.pdf)
 
