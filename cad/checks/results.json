@@ -1,0 +1,465 @@
+{
+ "started": "2026-12-25 04:26:00",
+ "mutation": null,
+ "stl": {
+  "wall-side": {
+   "triangles": 3820,
+   "manifold": true,
+   "bad_edges": 0,
+   "bbox_diff": 0.0,
+   "size": [
+    27.0,
+    213.2,
+    48.0
+   ],
+   "fits_bed": true,
+   "valid": true,
+   "qty": 4,
+   "est_g": 60.5,
+   "est_h": 1.69
+  },
+  "wall-side-port": {
+   "triangles": 5916,
+   "manifold": true,
+   "bad_edges": 0,
+   "bbox_diff": 0.0,
+   "size": [
+    27.0,
+    213.2,
+    48.0
+   ],
+   "fits_bed": true,
+   "valid": true,
+   "qty": 1,
+   "est_g": 58.9,
+   "est_h": 1.65
+  },
+  "wall-side-cable": {
+   "triangles": 5852,
+   "manifold": true,
+   "bad_edges": 0,
+   "bbox_diff": 0.0,
+   "size": [
+    27.0,
+    213.2,
+    48.0
+   ],
+   "fits_bed": true,
+   "valid": true,
+   "qty": 1,
+   "est_g": 60.2,
+   "est_h": 1.69
+  },
+  "wall-end-a": {
+   "triangles": 2444,
+   "manifold": true,
+   "bad_edges": 0,
+   "bbox_diff": 0.0,
+   "size": [
+    140.1,
+    27.0,
+    48.0
+   ],
+   "fits_bed": true,
+   "valid": true,
+   "qty": 2,
+   "est_g": 31.2,
+   "est_h": 0.87
+  },
+  "wall-end-b": {
+   "triangles": 2444,
+   "manifold": true,
+   "bad_edges": 0,
+   "bbox_diff": 0.0,
+   "size": [
+    140.1,
+    27.0,
+    48.0
+   ],
+   "fits_bed": true,
+   "valid": true,
+   "qty": 2,
+   "est_g": 31.2,
+   "est_h": 0.87
+  },
+  "rail-side-long": {
+   "triangles": 6108,
+   "manifold": true,
+   "bad_edges": 0,
+   "bbox_diff": 0.0,
+   "size": [
+    25.0,
+    213.2,
+    15.0
+   ],
+   "fits_bed": true,
+   "valid": true,
+   "qty": 4,
+   "est_g": 24.9,
+   "est_h": 0.7
+  },
+  "rail-side-short": {
+   "triangles": 6164,
+   "manifold": true,
+   "bad_edges": 0,
+   "bbox_diff": 0.0,
+   "size": [
+    25.0,
+    106.6,
+    15.0
+   ],
+   "fits_bed": true,
+   "valid": true,
+   "qty": 4,
+   "est_g": 13.5,
+   "est_h": 0.38
+  },
+  "rail-end": {
+   "triangles": 3780,
+   "manifold": true,
+   "bad_edges": 0,
+   "bbox_diff": 0.0,
+   "size": [
+    86.1,
+    25.0,
+    15.0
+   ],
+   "fits_bed": true,
+   "valid": true,
+   "qty": 4,
+   "est_g": 11.3,
+   "est_h": 0.32
+  },
+  "sensor-bridge": {
+   "triangles": 1148,
+   "manifold": true,
+   "bad_edges": 0,
+   "bbox_diff": 0.0,
+   "size": [
+    140.1,
+    20.74,
+    45.0
+   ],
+   "fits_bed": true,
+   "valid": true,
+   "qty": 4,
+   "est_g": 14.6,
+   "est_h": 0.41
+  },
+  "sheet-post": {
+   "triangles": 1504,
+   "manifold": true,
+   "bad_edges": 0,
+   "bbox_diff": 0.0047,
+   "size": [
+    30.0,
+    30.0,
+    45.0
+   ],
+   "fits_bed": true,
+   "valid": true,
+   "qty": 6,
+   "est_g": 5.3,
+   "est_h": 0.15
+  },
+  "tower-motor": {
+   "triangles": 7858,
+   "manifold": true,
+   "bad_edges": 0,
+   "bbox_diff": 0.0,
+   "size": [
+    44.0,
+    45.23,
+    82.0
+   ],
+   "fits_bed": true,
+   "valid": true,
+   "qty": 1,
+   "est_g": 30.1,
+   "est_h": 0.84
+  },
+  "tower-idler": {
+   "triangles": 7336,
+   "manifold": true,
+   "bad_edges": 0,
+   "bbox_diff": 0.0,
+   "size": [
+    44.0,
+    45.23,
+    82.0
+   ],
+   "fits_bed": true,
+   "valid": true,
+   "qty": 1,
+   "est_g": 33.9,
+   "est_h": 0.95
+  },
+  "carriage": {
+   "triangles": 3108,
+   "manifold": true,
+   "bad_edges": 0,
+   "bbox_diff": 0.0,
+   "size": [
+    76.0,
+    83.0,
+    64.0
+   ],
+   "fits_bed": true,
+   "valid": true,
+   "qty": 1,
+   "est_g": 54.0,
+   "est_h": 1.51
+  },
+  "belt-clamp": {
+   "triangles": 1028,
+   "manifold": true,
+   "bad_edges": 0,
+   "bbox_diff": 0.0,
+   "size": [
+    40.0,
+    8.0,
+    4.0
+   ],
+   "fits_bed": true,
+   "valid": true,
+   "qty": 1,
+   "est_g": 1.0,
+   "est_h": 0.03
+  },
+  "mallet-robot": {
+   "triangles": 3520,
+   "manifold": true,
+   "bad_edges": 0,
+   "bbox_diff": 0.0078,
+   "size": [
+    50.0,
+    50.0,
+    16.0
+   ],
+   "fits_bed": true,
+   "valid": true,
+   "qty": 1,
+   "est_g": 12.9,
+   "est_h": 0.36
+  },
+  "mallet-player": {
+   "triangles": 2012,
+   "manifold": true,
+   "bad_edges": 0,
+   "bbox_diff": 0.0093,
+   "size": [
+    60.0,
+    60.0,
+    40.0
+   ],
+   "fits_bed": true,
+   "valid": true,
+   "qty": 1,
+   "est_g": 23.8,
+   "est_h": 0.67
+  },
+  "puck": {
+   "triangles": 1532,
+   "manifold": true,
+   "bad_edges": 0,
+   "bbox_diff": 0.0062,
+   "size": [
+    40.0,
+    40.0,
+    4.5
+   ],
+   "fits_bed": true,
+   "valid": true,
+   "qty": 2,
+   "est_g": 2.9,
+   "est_h": 0.08
+  },
+  "goal-pocket": {
+   "triangles": 2124,
+   "manifold": true,
+   "bad_edges": 0,
+   "bbox_diff": 0.0,
+   "size": [
+    180.0,
+    84.0,
+    66.0
+   ],
+   "fits_bed": true,
+   "valid": true,
+   "qty": 2,
+   "est_g": 66.8,
+   "est_h": 1.87
+  },
+  "blower-duct": {
+   "triangles": 3136,
+   "manifold": true,
+   "bad_edges": 0,
+   "bbox_diff": 0.0,
+   "size": [
+    113.8,
+    114.55,
+    42.0
+   ],
+   "fits_bed": true,
+   "valid": true,
+   "qty": 1,
+   "est_g": 38.5,
+   "est_h": 1.08
+  },
+  "pod": {
+   "triangles": 8796,
+   "manifold": true,
+   "bad_edges": 0,
+   "bbox_diff": 0.0,
+   "size": [
+    106.0,
+    172.0,
+    46.0
+   ],
+   "fits_bed": true,
+   "valid": true,
+   "qty": 1,
+   "est_g": 87.8,
+   "est_h": 2.46
+  },
+  "pod-lid": {
+   "triangles": 2672,
+   "manifold": true,
+   "bad_edges": 0,
+   "bbox_diff": 0.0,
+   "size": [
+    106.0,
+    172.0,
+    3.0
+   ],
+   "fits_bed": true,
+   "valid": true,
+   "qty": 1,
+   "est_g": 38.2,
+   "est_h": 1.07
+  },
+  "drill-jig": {
+   "triangles": 8132,
+   "manifold": true,
+   "bad_edges": 0,
+   "bbox_diff": 0.0,
+   "size": [
+    200.0,
+    50.0,
+    8.0
+   ],
+   "fits_bed": true,
+   "valid": true,
+   "qty": 1,
+   "est_g": 30.4,
+   "est_h": 0.85
+  }
+ },
+ "print_totals": {
+  "files": 22,
+  "prints": 46,
+  "est_g": 1265,
+  "est_h": 35.4,
+  "settings": "0.4 nozzle, 0.2 layers, 3 perimeters (1.2 mm), 30 % infill, 8 mm3/s, PLA; no slicer: estimate from volume and area"
+ },
+ "parts": {
+  "instances": 271,
+  "printed": 44,
+  "printed_files": 22,
+  "fasteners": 140,
+  "screws": 73
+ },
+ "interference_default": {
+  "undeclared": [],
+  "declared": {
+   "heat-set insert melted into its pilot hole": 52,
+   "LM8UU press fit (bore 14.9 for 15.0)": 3,
+   "thread cut into a pilot (motor thread / self-tapping)": 6,
+   "screw thread in its insert/nut": 67,
+   "pulley on the motor shaft / shaft leaves the motor": 1,
+   "sensor leads soldered through the perfboard strip": 24
+  }
+ },
+ "screws": {
+  "screws": 73,
+  "hole_checks": 142,
+  "worst_axis_mm": 0.0,
+  "bad": []
+ },
+ "travel": {
+  "samples": 21,
+  "range": [
+   -95.0,
+   95.0
+  ],
+  "collisions": [],
+  "min_clearance_mm": 1.2,
+  "min_pair": [
+   "mallet_robot",
+   "sheet_top1",
+   -95.0
+  ],
+  "home_trip_xc": -98.2,
+  "hard_stop_xc": -99.7,
+  "flag_to_lever_at_soft_limit": 1.7
+ },
+ "design": {
+  "sheet_304.8": {
+   "seat_x": 12.0,
+   "lip_x": 10.0,
+   "edge_gap_x": 0.5,
+   "seat_y": 12.0,
+   "lip_y": 10.0
+  },
+  "sheet_300.0": {
+   "seat_x": 9.6,
+   "lip_x": 7.6,
+   "edge_gap_x": 2.9,
+   "seat_y": 7.2,
+   "lip_y": 5.2
+  },
+  "rail_lip_play_1_8in": 0.125,
+  "sensor_to_sheet_mm": 0.5,
+  "sensor_to_puck_mm": 3.8,
+  "puck_positions_without_full_sensor": 0,
+  "sensor_pitch": [
+   20.32,
+   20.32,
+   20.32,
+   20.32,
+   20.32,
+   25.4,
+   20.32,
+   20.32,
+   20.32,
+   20.32,
+   20.32
+  ],
+  "mallet_gap": 1.2,
+  "goal_mouth": 112.0,
+  "mallet_x_cover": [
+   -120.0,
+   120.0
+  ],
+  "drive": {
+   "force_N": 18.9,
+   "moving_kg": 0.136,
+   "rotor_equiv_kg": 0.133,
+   "accel_possible_m_s2": 70.0,
+   "accel_spec_m_s2": 25.0,
+   "step_rate_at_vmax_kHz": 48.0,
+   "steps_per_mm": 40.0,
+   "time_50mm_ms": 89.4
+  },
+  "air": {
+   "puck_g": 2.96,
+   "lift_Pa": 23.1,
+   "blower_max_Pa": 701,
+   "holes": 264,
+   "open_area_mm2": 467
+  }
+ },
+ "fail": [],
+ "result": "PASS",
+ "seconds": 35
+}

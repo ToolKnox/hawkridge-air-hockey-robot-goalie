@@ -1,0 +1,410 @@
+{
+ "wall-side": {
+  "stl": "out/stl/wall-side.stl",
+  "step": "out/step/wall-side.step",
+  "orientation": "deck (sheet seat) on the bed",
+  "qty": 4,
+  "bbox": [
+   -13.5,
+   -106.6,
+   0.0,
+   13.5,
+   106.6,
+   48.0
+  ],
+  "volume_mm3": 76528.9,
+  "area_mm2": 61429.3,
+  "est_g": 60.5,
+  "est_h": 1.69
+ },
+ "wall-side-port": {
+  "stl": "out/stl/wall-side-port.stl",
+  "step": "out/step/wall-side-port.step",
+  "orientation": "deck on the bed",
+  "qty": 1,
+  "bbox": [
+   -13.5,
+   -106.6,
+   0.0,
+   13.5,
+   106.6,
+   48.0
+  ],
+  "volume_mm3": 73970.2,
+  "area_mm2": 60193.8,
+  "est_g": 58.9,
+  "est_h": 1.65
+ },
+ "wall-side-cable": {
+  "stl": "out/stl/wall-side-cable.stl",
+  "step": "out/step/wall-side-cable.step",
+  "orientation": "deck on the bed",
+  "qty": 1,
+  "bbox": [
+   -13.5,
+   -106.6,
+   0.0,
+   13.5,
+   106.6,
+   48.0
+  ],
+  "volume_mm3": 76108.4,
+  "area_mm2": 61280.9,
+  "est_g": 60.2,
+  "est_h": 1.69
+ },
+ "wall-end-a": {
+  "stl": "out/stl/wall-end-a.stl",
+  "step": "out/step/wall-end-a.step",
+  "orientation": "deck on the bed",
+  "qty": 2,
+  "bbox": [
+   -70.05,
+   -13.5,
+   0.0,
+   70.05,
+   13.5,
+   48.0
+  ],
+  "volume_mm3": 39111.7,
+  "area_mm2": 31889.8,
+  "est_g": 31.2,
+  "est_h": 0.87
+ },
+ "wall-end-b": {
+  "stl": "out/stl/wall-end-b.stl",
+  "step": "out/step/wall-end-b.step",
+  "orientation": "deck on the bed",
+  "qty": 2,
+  "bbox": [
+   -70.05,
+   -13.5,
+   0.0,
+   70.05,
+   13.5,
+   48.0
+  ],
+  "volume_mm3": 39111.7,
+  "area_mm2": 31889.8,
+  "est_g": 31.2,
+  "est_h": 0.87
+ },
+ "rail-side-long": {
+  "stl": "out/stl/rail-side-long.stl",
+  "step": "out/step/rail-side-long.step",
+  "orientation": "top face on the bed",
+  "qty": 4,
+  "bbox": [
+   -12.5,
+   -106.6,
+   0.0,
+   12.5,
+   106.6,
+   15.0
+  ],
+  "volume_mm3": 33782.1,
+  "area_mm2": 23646.4,
+  "est_g": 24.9,
+  "est_h": 0.7
+ },
+ "rail-side-short": {
+  "stl": "out/stl/rail-side-short.stl",
+  "step": "out/step/rail-side-short.step",
+  "orientation": "top face on the bed",
+  "qty": 4,
+  "bbox": [
+   -12.5,
+   -53.3,
+   -0.0,
+   12.5,
+   53.3,
+   15.0
+  ],
+  "volume_mm3": 18478.6,
+  "area_mm2": 12807.4,
+  "est_g": 13.5,
+  "est_h": 0.38
+ },
+ "rail-end": {
+  "stl": "out/stl/rail-end.stl",
+  "step": "out/step/rail-end.step",
+  "orientation": "top face on the bed",
+  "qty": 4,
+  "bbox": [
+   -43.05,
+   -12.5,
+   0.0,
+   43.05,
+   12.5,
+   15.0
+  ],
+  "volume_mm3": 16569.0,
+  "area_mm2": 9886.7,
+  "est_g": 11.3,
+  "est_h": 0.32
+ },
+ "sensor-bridge": {
+  "stl": "out/stl/sensor-bridge.stl",
+  "step": "out/step/sensor-bridge.step",
+  "orientation": "channel top (sheet side) on the bed",
+  "qty": 4,
+  "bbox": [
+   -70.05,
+   -10.37,
+   0.0,
+   70.05,
+   10.37,
+   45.0
+  ],
+  "volume_mm3": 18905.3,
+  "area_mm2": 14519.4,
+  "est_g": 14.6,
+  "est_h": 0.41
+ },
+ "sheet-post": {
+  "stl": "out/stl/sheet-post.stl",
+  "step": "out/step/sheet-post.step",
+  "orientation": "foot on the bed",
+  "qty": 6,
+  "bbox": [
+   -15.0,
+   -15.0,
+   0.0,
+   15.0,
+   15.0,
+   45.0
+  ],
+  "volume_mm3": 6722.9,
+  "area_mm2": 5376.9,
+  "est_g": 5.3,
+  "est_h": 0.15
+ },
+ "tower-motor": {
+  "stl": "out/stl/tower-motor.stl",
+  "step": "out/step/tower-motor.step",
+  "orientation": "base on the bed",
+  "qty": 1,
+  "bbox": [
+   -22.0,
+   -22.6125,
+   0.0,
+   22.0,
+   22.6125,
+   82.0
+  ],
+  "volume_mm3": 45034.7,
+  "area_mm2": 25711.2,
+  "est_g": 30.1,
+  "est_h": 0.84
+ },
+ "tower-idler": {
+  "stl": "out/stl/tower-idler.stl",
+  "step": "out/step/tower-idler.step",
+  "orientation": "base on the bed",
+  "qty": 1,
+  "bbox": [
+   -22.0,
+   -22.6125,
+   0.0,
+   22.0,
+   22.6125,
+   82.0
+  ],
+  "volume_mm3": 51760.2,
+  "area_mm2": 28141.9,
+  "est_g": 33.9,
+  "est_h": 0.95
+ },
+ "carriage": {
+  "stl": "out/stl/carriage.stl",
+  "step": "out/step/carriage.step",
+  "orientation": "-x side face on the bed (bores vertical)",
+  "qty": 1,
+  "bbox": [
+   -38.0,
+   -41.5,
+   0.0,
+   38.0,
+   41.5,
+   64.0
+  ],
+  "volume_mm3": 103124.2,
+  "area_mm2": 29947.4,
+  "est_g": 54.0,
+  "est_h": 1.51
+ },
+ "belt-clamp": {
+  "stl": "out/stl/belt-clamp.stl",
+  "step": "out/step/belt-clamp.step",
+  "orientation": "flat",
+  "qty": 1,
+  "bbox": [
+   -20.0,
+   -4.0,
+   0.0,
+   20.0,
+   4.0,
+   4.0
+  ],
+  "volume_mm3": 1207.4,
+  "area_mm2": 1073.1,
+  "est_g": 1.0,
+  "est_h": 0.03
+ },
+ "mallet-robot": {
+  "stl": "out/stl/mallet-robot.stl",
+  "step": "out/step/mallet-robot.step",
+  "orientation": "playing face on the bed",
+  "qty": 1,
+  "bbox": [
+   -25.0,
+   -25.0,
+   0.0,
+   25.0,
+   25.0,
+   16.0
+  ],
+  "volume_mm3": 19323.9,
+  "area_mm2": 10957.9,
+  "est_g": 12.9,
+  "est_h": 0.36
+ },
+ "mallet-player": {
+  "stl": "out/stl/mallet-player.stl",
+  "step": "out/step/mallet-player.step",
+  "orientation": "playing face on the bed (black PLA)",
+  "qty": 1,
+  "bbox": [
+   -30.0,
+   -30.0,
+   0.0,
+   30.0,
+   30.0,
+   40.0
+  ],
+  "volume_mm3": 48905.2,
+  "area_mm2": 10731.7,
+  "est_g": 23.8,
+  "est_h": 0.67
+ },
+ "puck": {
+  "stl": "out/stl/puck.stl",
+  "step": "out/step/puck.step",
+  "orientation": "playing face on the bed (white PLA)",
+  "qty": 2,
+  "bbox": [
+   -20.0,
+   -20.0,
+   0.0,
+   20.0,
+   20.0,
+   4.5
+  ],
+  "volume_mm3": 2387.0,
+  "area_mm2": 3911.8,
+  "est_g": 2.9,
+  "est_h": 0.08
+ },
+ "goal-pocket": {
+  "stl": "out/stl/goal-pocket.stl",
+  "step": "out/step/goal-pocket.step",
+  "orientation": "floor on the bed",
+  "qty": 2,
+  "bbox": [
+   -90.0,
+   -42.0,
+   0.0,
+   90.0,
+   42.0,
+   66.0
+  ],
+  "volume_mm3": 84982.6,
+  "area_mm2": 67609.2,
+  "est_g": 66.8,
+  "est_h": 1.87
+ },
+ "blower-duct": {
+  "stl": "out/stl/blower-duct.stl",
+  "step": "out/step/blower-duct.step",
+  "orientation": "base plate on the bed",
+  "qty": 1,
+  "bbox": [
+   -56.9,
+   -57.275,
+   0.0,
+   56.9,
+   57.275,
+   42.0
+  ],
+  "volume_mm3": 54636.0,
+  "area_mm2": 34893.8,
+  "est_g": 38.5,
+  "est_h": 1.08
+ },
+ "pod": {
+  "stl": "out/stl/pod.stl",
+  "step": "out/step/pod.step",
+  "orientation": "floor on the bed",
+  "qty": 1,
+  "bbox": [
+   -53.0,
+   -86.0,
+   0.0,
+   53.0,
+   86.0,
+   46.0
+  ],
+  "volume_mm3": 116350.4,
+  "area_mm2": 85563.7,
+  "est_g": 87.8,
+  "est_h": 2.46
+ },
+ "pod-lid": {
+  "stl": "out/stl/pod-lid.stl",
+  "step": "out/step/pod-lid.step",
+  "orientation": "top face on the bed",
+  "qty": 1,
+  "bbox": [
+   -53.0,
+   -86.0,
+   0.0,
+   53.0,
+   86.0,
+   3.0
+  ],
+  "volume_mm3": 50144.9,
+  "area_mm2": 37598.0,
+  "est_g": 38.2,
+  "est_h": 1.07
+ },
+ "drill-jig": {
+  "stl": "out/stl/drill-jig.stl",
+  "step": "out/step/drill-jig.step",
+  "orientation": "flat, pins up",
+  "qty": 1,
+  "bbox": [
+   -100.0,
+   -25.0,
+   0.0,
+   100.0,
+   25.0,
+   8.0
+  ],
+  "volume_mm3": 49850.4,
+  "area_mm2": 22836.7,
+  "est_g": 30.4,
+  "est_h": 0.85
+ },
+ "_assembly": {
+  "step": "out/step/air-hockey-robot-goalie-assembly.step",
+  "parts": 271,
+  "xc": 30.0
+ },
+ "_totals": {
+  "files": 22,
+  "prints": 46,
+  "est_g": 1265,
+  "est_h": 35.4,
+  "settings": "0.4 nozzle, 0.2 layers, 3 perimeters (1.2 mm), 30 % infill, 8 mm3/s, PLA; no slicer: estimate from volume and area"
+ }
+}

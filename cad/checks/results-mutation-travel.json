@@ -1,0 +1,100 @@
+{
+ "started": "2026-12-25 04:34:48",
+ "mutation": "travel",
+ "parts": {
+  "instances": 271,
+  "printed": 44,
+  "printed_files": 22,
+  "fasteners": 140,
+  "screws": 73
+ },
+ "interference_default": {
+  "undeclared": [],
+  "declared": {
+   "heat-set insert melted into its pilot hole": 52,
+   "LM8UU press fit (bore 14.9 for 15.0)": 3,
+   "thread cut into a pilot (motor thread / self-tapping)": 6,
+   "screw thread in its insert/nut": 67,
+   "pulley on the motor shaft / shaft leaves the motor": 1,
+   "sensor leads soldered through the perfboard strip": 24
+  }
+ },
+ "screws": {
+  "screws": 73,
+  "hole_checks": 142,
+  "worst_axis_mm": 0.0,
+  "bad": []
+ },
+ "travel": {
+  "samples": 21,
+  "range": [
+   -112.0,
+   112.0
+  ],
+  "collisions": [
+   [
+    -112.0,
+    "carriage",
+    "tower_motor",
+    2273.708
+   ],
+   [
+    -112.0,
+    "carriage",
+    "switch",
+    135.054
+   ],
+   [
+    -112.0,
+    "carriage",
+    "screw_49",
+    19.891
+   ],
+   [
+    -112.0,
+    "carriage",
+    "screw_50",
+    13.422
+   ],
+   [
+    -100.8,
+    "carriage",
+    "switch",
+    58.08
+   ],
+   [
+    -100.8,
+    "carriage",
+    "switch_lever",
+    19.2
+   ],
+   [
+    112.0,
+    "carriage",
+    "tower_idler",
+    1966.508
+   ]
+  ],
+  "min_clearance_mm": 1.2,
+  "min_pair": [
+   "mallet_robot",
+   "sheet_top1",
+   -112.0
+  ],
+  "home_trip_xc": -98.2,
+  "hard_stop_xc": -99.7,
+  "flag_to_lever_at_soft_limit": -15.3
+ },
+ "fail": [
+  "travel collision [-112.0, 'carriage', 'tower_motor', 2273.708]",
+  "travel collision [-112.0, 'carriage', 'switch', 135.054]",
+  "travel collision [-112.0, 'carriage', 'screw_49', 19.891]",
+  "travel collision [-112.0, 'carriage', 'screw_50', 13.422]",
+  "travel collision [-100.8, 'carriage', 'switch', 58.08]",
+  "travel collision [-100.8, 'carriage', 'switch_lever', 19.2]",
+  "travel collision [112.0, 'carriage', 'tower_idler', 1966.508]",
+  "home switch geometry: trip -98.20 hard -99.70 soft gap -15.30"
+ ],
+ "result": "FAIL",
+ "seconds": 27
+}

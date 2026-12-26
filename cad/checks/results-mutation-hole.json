@@ -1,0 +1,54 @@
+{
+ "started": "2026-12-25 04:33:57",
+ "mutation": "hole",
+ "parts": {
+  "instances": 271,
+  "printed": 44,
+  "printed_files": 22,
+  "fasteners": 140,
+  "screws": 73
+ },
+ "interference_default": {
+  "undeclared": [
+   [
+    "belt_clamp",
+    "screw_45",
+    0.707
+   ]
+  ],
+  "declared": {
+   "heat-set insert melted into its pilot hole": 52,
+   "LM8UU press fit (bore 14.9 for 15.0)": 3,
+   "thread cut into a pilot (motor thread / self-tapping)": 6,
+   "screw thread in its insert/nut": 67,
+   "pulley on the motor shaft / shaft leaves the motor": 1,
+   "sensor leads soldered through the perfboard strip": 24
+  }
+ },
+ "screws": {
+  "screws": 73,
+  "hole_checks": 142,
+  "worst_axis_mm": 0.3,
+  "bad": [
+   [
+    "belt clamp M3x10 x-3.5",
+    "belt_clamp",
+    3.4,
+    0.3
+   ],
+   [
+    "belt clamp M3x10 x-3.5",
+    "carriage",
+    4.0,
+    0.3
+   ]
+  ]
+ },
+ "fail": [
+  "interference default: ['belt_clamp', 'screw_45', 0.707]",
+  "screw: ['belt clamp M3x10 x-3.5', 'belt_clamp', 3.4, 0.3]",
+  "screw: ['belt clamp M3x10 x-3.5', 'carriage', 4.0, 0.3]"
+ ],
+ "result": "FAIL",
+ "seconds": 18
+}

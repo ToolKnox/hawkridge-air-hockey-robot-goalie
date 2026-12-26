@@ -1,0 +1,362 @@
+{
+  "version": 1,
+  "author": "Hawkridge",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-s3-devkitc-1",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "knob_MUX_SIG_A",
+      "top": -160,
+      "left": -260,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "knob_MUX_SIG_B",
+      "top": -50,
+      "left": -260,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_MUX_S0",
+      "top": -220,
+      "left": 250,
+      "attrs": {
+        "color": "yellow",
+        "label": "MUX_S0"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_MUX_S1",
+      "top": -180,
+      "left": 310,
+      "attrs": {
+        "color": "yellow",
+        "label": "MUX_S1"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_MUX_S2",
+      "top": -140,
+      "left": 250,
+      "attrs": {
+        "color": "yellow",
+        "label": "MUX_S2"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_MUX_S3",
+      "top": -100,
+      "left": 310,
+      "attrs": {
+        "color": "yellow",
+        "label": "MUX_S3"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_IR_EMIT",
+      "top": -60,
+      "left": 250,
+      "attrs": {
+        "color": "red",
+        "label": "IR_EMIT"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_FAN_PWM",
+      "top": -20,
+      "left": 310,
+      "attrs": {
+        "color": "blue",
+        "label": "FAN_PWM"
+      }
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "sw_HOME",
+      "top": 200,
+      "left": -240,
+      "attrs": {
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_GOAL_ROBOT",
+      "top": 270,
+      "left": -240,
+      "attrs": {
+        "color": "blue",
+        "label": "GOAL_ROBOT"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_GOAL_PLAYER",
+      "top": 340,
+      "left": -240,
+      "attrs": {
+        "color": "blue",
+        "label": "GOAL_PLAYER"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_BTN_GO",
+      "top": 410,
+      "left": -240,
+      "attrs": {
+        "color": "green",
+        "label": "BTN_GO"
+      }
+    },
+    {
+      "type": "wokwi-a4988",
+      "id": "drv",
+      "top": 180,
+      "left": 300,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-stepper-motor",
+      "id": "motor",
+      "top": 100,
+      "left": 420,
+      "attrs": {
+        "size": "17"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "knob_MUX_SIG_A:VCC",
+      "esp:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "knob_MUX_SIG_A:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "knob_MUX_SIG_A:SIG",
+      "esp:4",
+      "orange",
+      []
+    ],
+    [
+      "knob_MUX_SIG_B:VCC",
+      "esp:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "knob_MUX_SIG_B:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "knob_MUX_SIG_B:SIG",
+      "esp:5",
+      "orange",
+      []
+    ],
+    [
+      "led_MUX_S0:A",
+      "esp:6",
+      "green",
+      []
+    ],
+    [
+      "led_MUX_S0:C",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "led_MUX_S1:A",
+      "esp:7",
+      "green",
+      []
+    ],
+    [
+      "led_MUX_S1:C",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "led_MUX_S2:A",
+      "esp:15",
+      "green",
+      []
+    ],
+    [
+      "led_MUX_S2:C",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "led_MUX_S3:A",
+      "esp:16",
+      "green",
+      []
+    ],
+    [
+      "led_MUX_S3:C",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "led_IR_EMIT:A",
+      "esp:17",
+      "green",
+      []
+    ],
+    [
+      "led_IR_EMIT:C",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "led_FAN_PWM:A",
+      "esp:18",
+      "green",
+      []
+    ],
+    [
+      "led_FAN_PWM:C",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "sw_HOME:2",
+      "esp:13",
+      "violet",
+      []
+    ],
+    [
+      "sw_HOME:1",
+      "esp:GND.2",
+      "black",
+      []
+    ],
+    [
+      "btn_GOAL_ROBOT:1.l",
+      "esp:14",
+      "violet",
+      []
+    ],
+    [
+      "btn_GOAL_ROBOT:2.l",
+      "esp:GND.2",
+      "black",
+      []
+    ],
+    [
+      "btn_GOAL_PLAYER:1.l",
+      "esp:21",
+      "violet",
+      []
+    ],
+    [
+      "btn_GOAL_PLAYER:2.l",
+      "esp:GND.2",
+      "black",
+      []
+    ],
+    [
+      "btn_BTN_GO:1.l",
+      "esp:9",
+      "violet",
+      []
+    ],
+    [
+      "btn_BTN_GO:2.l",
+      "esp:GND.2",
+      "black",
+      []
+    ],
+    [
+      "drv:STEP",
+      "esp:10",
+      "green",
+      []
+    ],
+    [
+      "drv:DIR",
+      "esp:11",
+      "blue",
+      []
+    ],
+    [
+      "drv:ENABLE",
+      "esp:12",
+      "orange",
+      []
+    ],
+    [
+      "drv:SLEEP",
+      "drv:RESET",
+      "gray",
+      []
+    ],
+    [
+      "drv:VDD",
+      "esp:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "drv:GND",
+      "esp:GND.4",
+      "black",
+      []
+    ],
+    [
+      "drv:1B",
+      "motor:B-",
+      "black",
+      []
+    ],
+    [
+      "drv:1A",
+      "motor:B+",
+      "green",
+      []
+    ],
+    [
+      "drv:2A",
+      "motor:A+",
+      "blue",
+      []
+    ],
+    [
+      "drv:2B",
+      "motor:A-",
+      "red",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

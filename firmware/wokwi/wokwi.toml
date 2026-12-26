@@ -1,0 +1,6 @@
+# Wokwi simulation of the goalie firmware (Wokwi for VS Code or the Wokwi CLI).
+# Build first: arduino-cli compile --fqbn esp32:esp32:esp32s3 --output-dir firmware/build firmware/goalie
+[wokwi]
+version = 1
+firmware = '../build/goalie.ino.merged.bin'
+elf = '../build/goalie.ino.elf'

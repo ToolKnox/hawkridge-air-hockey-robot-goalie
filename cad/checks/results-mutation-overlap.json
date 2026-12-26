@@ -1,0 +1,148 @@
+{
+ "started": "2026-12-25 04:35:34",
+ "mutation": "overlap",
+ "parts": {
+  "instances": 271,
+  "printed": 44,
+  "printed_files": 22,
+  "fasteners": 140,
+  "screws": 73
+ },
+ "interference_default": {
+  "undeclared": [],
+  "declared": {
+   "heat-set insert melted into its pilot hole": 52,
+   "LM8UU press fit (bore 14.9 for 15.0)": 3,
+   "thread cut into a pilot (motor thread / self-tapping)": 6,
+   "screw thread in its insert/nut": 67,
+   "pulley on the motor shaft / shaft leaves the motor": 1,
+   "sensor leads soldered through the perfboard strip": 24
+  }
+ },
+ "screws": {
+  "screws": 73,
+  "hole_checks": 142,
+  "worst_axis_mm": 0.0,
+  "bad": []
+ },
+ "travel": {
+  "samples": 21,
+  "range": [
+   -95.0,
+   95.0
+  ],
+  "collisions": [
+   [
+    -95.0,
+    "carriage",
+    "erail_RL",
+    160.0
+   ],
+   [
+    -85.5,
+    "carriage",
+    "erail_RL",
+    160.0
+   ],
+   [
+    -76.0,
+    "carriage",
+    "erail_RL",
+    150.995
+   ],
+   [
+    -76.0,
+    "carriage",
+    "screw_24",
+    3.251
+   ],
+   [
+    -66.5,
+    "carriage",
+    "erail_RL",
+    147.991
+   ],
+   [
+    -66.5,
+    "carriage",
+    "screw_24",
+    4.572
+   ],
+   [
+    -57.0,
+    "carriage",
+    "erail_RL",
+    100.0
+   ],
+   [
+    57.0,
+    "carriage",
+    "erail_RR",
+    100.0
+   ],
+   [
+    66.5,
+    "carriage",
+    "erail_RR",
+    147.991
+   ],
+   [
+    66.5,
+    "carriage",
+    "screw_26",
+    4.572
+   ],
+   [
+    76.0,
+    "carriage",
+    "erail_RR",
+    150.995
+   ],
+   [
+    76.0,
+    "carriage",
+    "screw_26",
+    3.251
+   ],
+   [
+    85.5,
+    "carriage",
+    "erail_RR",
+    160.0
+   ],
+   [
+    95.0,
+    "carriage",
+    "erail_RR",
+    160.0
+   ]
+  ],
+  "min_clearance_mm": 1.2,
+  "min_pair": [
+   "mallet_robot",
+   "sheet_top1",
+   -95.0
+  ],
+  "home_trip_xc": -98.2,
+  "hard_stop_xc": -99.7,
+  "flag_to_lever_at_soft_limit": 1.7
+ },
+ "fail": [
+  "travel collision [-95.0, 'carriage', 'erail_RL', 160.0]",
+  "travel collision [-85.5, 'carriage', 'erail_RL', 160.0]",
+  "travel collision [-76.0, 'carriage', 'erail_RL', 150.995]",
+  "travel collision [-76.0, 'carriage', 'screw_24', 3.251]",
+  "travel collision [-66.5, 'carriage', 'erail_RL', 147.991]",
+  "travel collision [-66.5, 'carriage', 'screw_24', 4.572]",
+  "travel collision [-57.0, 'carriage', 'erail_RL', 100.0]",
+  "travel collision [57.0, 'carriage', 'erail_RR', 100.0]",
+  "travel collision [66.5, 'carriage', 'erail_RR', 147.991]",
+  "travel collision [66.5, 'carriage', 'screw_26', 4.572]",
+  "travel collision [76.0, 'carriage', 'erail_RR', 150.995]",
+  "travel collision [76.0, 'carriage', 'screw_26', 3.251]",
+  "travel collision [85.5, 'carriage', 'erail_RR', 160.0]",
+  "travel collision [95.0, 'carriage', 'erail_RR', 160.0]"
+ ],
+ "result": "FAIL",
+ "seconds": 27
+}
