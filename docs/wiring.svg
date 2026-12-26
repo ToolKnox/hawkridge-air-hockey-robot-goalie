@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="760" viewBox="0 0 1180 760" font-family="Helvetica, Arial, sans-serif" font-size="13">
+<rect width="1180" height="760" fill="#ffffff"/>
+<text x="20" y="30" font-size="20" font-weight="bold">Air hockey robot goalie: wiring</text>
+<rect x="430" y="60" width="300" height="330" rx="6" fill="#e8f0ff" stroke="#333"/>
+<text x="438" y="78" font-weight="bold">ESP32-S3-DevKitC-1</text>
+<text x="438" y="96">GPIO4   MUX_SIG_A</text>
+<text x="438" y="112">GPIO5   MUX_SIG_B</text>
+<text x="438" y="128">GPIO6   MUX_S0</text>
+<text x="438" y="144">GPIO7   MUX_S1</text>
+<text x="438" y="160">GPIO15  MUX_S2</text>
+<text x="438" y="176">GPIO16  MUX_S3</text>
+<text x="438" y="192">GPIO17  IR_EMIT</text>
+<text x="438" y="208">GPIO18  FAN_PWM</text>
+<text x="438" y="224">GPIO10  STEP</text>
+<text x="438" y="240">GPIO11  DIR</text>
+<text x="438" y="256">GPIO12  EN</text>
+<text x="438" y="272">GPIO13  HOME</text>
+<text x="438" y="288">GPIO14  GOAL_ROBOT</text>
+<text x="438" y="304">GPIO21  GOAL_PLAYER</text>
+<text x="438" y="320">GPIO9   BTN_GO</text>
+<text x="438" y="336">5V pin  &lt;- buck 5 V (via 1N5819)</text>
+<text x="438" y="352">3V3     -&gt; muxes, sensors, EN pull-up</text>
+<rect x="40" y="60" width="300" height="150" rx="6" fill="#f4f4f4" stroke="#333"/>
+<text x="48" y="78" font-weight="bold">Row A + row B sensor strips</text>
+<text x="48" y="96">24 x TCRT5000 (4 strips of 6)</text>
+<text x="48" y="112">emitters: 4 strings of 6 + 220 ohm</text>
+<text x="48" y="128">  from 12 V, low side via MOSFET 1</text>
+<text x="48" y="144">detectors: collector 3V3, emitter</text>
+<text x="48" y="160">  -&gt; 4.7 k to GND -&gt; mux channel 0-11</text>
+<rect x="40" y="240" width="300" height="110" rx="6" fill="#f4f4f4" stroke="#333"/>
+<text x="48" y="258" font-weight="bold">2 x CD74HC4067 mux</text>
+<text x="48" y="276">VCC 3V3, GND, EN to GND</text>
+<text x="48" y="292">S0-S3 shared (GPIO 6 7 15 16)</text>
+<text x="48" y="308">SIG A -&gt; GPIO4, SIG B -&gt; GPIO5</text>
+<rect x="40" y="380" width="300" height="130" rx="6" fill="#f4f4f4" stroke="#333"/>
+<text x="48" y="398" font-weight="bold">MOSFET modules (AOD4184)</text>
+<text x="48" y="416">1: IR_EMIT GPIO17, load = emitter strings</text>
+<text x="48" y="432">2: FAN_PWM GPIO18, load = 9733 blower</text>
+<text x="48" y="448">V+ 12 V, GND common, 1N5819 across</text>
+<text x="48" y="464">the blower (stripe to +12 V)</text>
+<rect x="820" y="60" width="320" height="150" rx="6" fill="#fff2e0" stroke="#333"/>
+<text x="828" y="78" font-weight="bold">TMC2209 carrier + NEMA17</text>
+<text x="828" y="96">VM 12 V + 100 uF 35 V, GND</text>
+<text x="828" y="112">VIO 3V3, MS1 = MS2 = GND (1/8)</text>
+<text x="828" y="128">STEP GPIO10, DIR GPIO11, EN GPIO12</text>
+<text x="828" y="144">A1 A2 B1 B2 -&gt; motor coils</text>
+<text x="828" y="160">Vref for 1.0 A RMS (guide step)</text>
+<rect x="820" y="240" width="320" height="120" rx="6" fill="#fff2e0" stroke="#333"/>
+<text x="828" y="258" font-weight="bold">Switch, beams, button</text>
+<text x="828" y="276">HOME: SS-5GL C to GND, NC to GPIO13</text>
+<text x="828" y="292">beam RX OUT -&gt; GPIO14 / GPIO21</text>
+<text x="828" y="308">beam TX + RX: 3V3 and GND</text>
+<text x="828" y="324">GO/STOP: GPIO9 to GND</text>
+<rect x="820" y="400" width="320" height="150" rx="6" fill="#ffe8e8" stroke="#333"/>
+<text x="828" y="418" font-weight="bold">Power</text>
+<text x="828" y="436">12 V 5 A plug-in adapter -&gt; DC jack</text>
+<text x="828" y="452">-&gt; KCD11 rocker -&gt; 12 V bus:</text>
+<text x="828" y="468">  TMC2209 VM, MOSFET loads, buck IN</text>
+<text x="828" y="484">MP1584 buck set to 5.0 V -&gt; 1N5819</text>
+<text x="828" y="500">  -&gt; DevKit 5V pin. No mains anywhere.</text>
+<text x="828" y="516">Rocker off before plugging USB.</text>
+<polyline points="340,130 385.0,130 385.0,130 430,130" fill="none" stroke="#2a7" stroke-width="2"/>
+<text x="344" y="126" fill="#2a7">sensor rows</text>
+<polyline points="340,290 385.0,290 385.0,110 430,110" fill="none" stroke="#2a7" stroke-width="2"/>
+<text x="344" y="286" fill="#2a7">SIG, S0-S3</text>
+<polyline points="340,440 385.0,440 385.0,210 430,210" fill="none" stroke="#a52" stroke-width="2"/>
+<text x="344" y="436" fill="#a52">GPIO17/18</text>
+<polyline points="730,230 775.0,230 775.0,130 820,130" fill="none" stroke="#25a" stroke-width="2"/>
+<text x="734" y="226" fill="#25a">STEP DIR EN</text>
+<polyline points="730,300 775.0,300 775.0,290 820,290" fill="none" stroke="#25a" stroke-width="2"/>
+<text x="734" y="296" fill="#25a">inputs</text>
+<polyline points="820,470 775.0,470 775.0,370 730,370" fill="none" stroke="#c22" stroke-width="2"/>
+<text x="734" y="366" fill="#c22">5 V</text>
+<text x="20" y="740" font-size="12">Designed by Hawkridge. Pin map = docs/firmware-spec.md = docs/build-guide.md (checked by cad/wiring.py).</text>
+</svg>
